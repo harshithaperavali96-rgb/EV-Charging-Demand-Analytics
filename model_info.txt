@@ -1,0 +1,83 @@
+
+EV CHARGING DEMAND ANALYTICS
+MACHINE LEARNING MODEL INFORMATION
+=================================
+
+1. MODEL DETAILS
+
+Algorithm: Random Forest Regressor
+Learning Type: Supervised Machine Learning
+Problem Type: Regression
+Framework: Scikit-learn
+Programming Language: Python
+
+2. DATASET INFORMATION
+
+Dataset: Synthetic EV Charging Session Data
+Total Records: 30
+Training Records: 24
+Testing Records: 6
+Training Ratio: 80%
+Testing Ratio: 20%
+Splitting Method: Chronological Split
+
+3. INPUT FEATURES
+
+- Charging Start Hour
+- Temperature
+- Weekend Indicator
+- Encoded Charging Station ID
+
+4. TARGET VARIABLE
+
+Energy Consumption (kWh)
+
+5. DATA PREPROCESSING
+
+- Duplicate Removal
+- Missing Value Handling
+- Date Conversion
+- Feature Engineering
+- One-Hot Encoding
+
+6. MODEL PARAMETERS
+
+n_estimators = 100
+max_depth = 5
+random_state = 42
+
+7. EVALUATION METRICS
+
+- Mean Absolute Error (MAE)
+- Root Mean Squared Error (RMSE)
+- R-squared Score (R2)
+
+8. EXPECTED OUTPUT FILES
+
+- ev_demand_model.pkl
+- prediction_results.csv
+- demand_prediction.png
+- feature_importance.csv
+- model_metrics.txt
+
+9. APPLICATIONS
+
+- EV Charging Demand Estimation
+- Energy Consumption Analysis
+- Charging Infrastructure Planning
+- Charging Station Optimization
+
+10. MODEL STATUS AND LIMITATIONS
+
+This is a reconstructed demonstration model.
+The original project results are unavailable.
+
+Evaluation metrics will be generated when
+demand_prediction.py is executed.
+
+The small synthetic dataset is intended for
+demonstration and does not establish real-world
+forecasting performance.
+
+AUTHOR
+Peravali Harshitha
